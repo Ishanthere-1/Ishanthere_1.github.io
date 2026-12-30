@@ -1,0 +1,12 @@
+img {
+    border-radius: 30px ;
+    width: 380px;
+    height: 320px;
+    border-style:dotted;
+}
+body {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align : center;
+    background-color: rgb(184, 231, 75);
+color: rgb(21, 135, 21) 
+;}
